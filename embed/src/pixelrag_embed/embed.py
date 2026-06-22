@@ -1055,7 +1055,6 @@ def _embed_tile_infos_with_engine(
         logger.error("GPU %d: I/O producer failed: %s", gpu_id, producer_error[0])
 
     deduped = len(tile_hashes) - unique_total
-    100.0 * deduped / len(tile_hashes) if tile_hashes else 0.0
     n_skipped = skipped_oversized[0]
     logger.info(
         "GPU %d: %d images, %d unique (%d deduped, %d skipped>875), embedded %d, pipeline %.2fs (%.1f chunks/s)"
